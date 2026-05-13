@@ -1,0 +1,35 @@
+# ---- Секреты ----
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# ---- Данные (не коммитим тяжёлые датасеты) ----
+data/
+*.csv
+*.7z
+*.zip
+kkbox-churn-prediction-challenge*
+
+# ---- Артефакты ML ----
+models/
+*.cbm
+*.pkl
+*.joblib
+
+# ---- Jupyter / Python ----
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
